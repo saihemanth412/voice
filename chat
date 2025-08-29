@@ -1,0 +1,6 @@
+
+streamlit_app.py              # Your main Streamlit app (entry point)
+requirements.txt              # For local testing (PC or VS Code)
+requirements.snowflake.txt    # For Snowflake deployment
+.gitignore                    # (optional) ignore cache/__pycache__/venv
+README.md                     # (optional) explain your project
